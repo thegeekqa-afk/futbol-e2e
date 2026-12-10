@@ -16,7 +16,7 @@ Asegurar la calidad funcional, de accesibilidad, visual y de contrato de la API 
 | Fallbacks | Si `/api/teams` falla, el front usa datos locales (`data.ts`); si fallan comentarios, devuelve `[]` | Probados con `page.route` |
 | Datos | Producción compartida, votos/comentarios cambian en vivo | Visual y resiliencia usan **datos mockeados deterministas** |
 
-Sin `data-testid` → los locators usan roles, placeholders y texto (ver *Recomendaciones*).
+Los locators se centralizan en Page Objects y Component Objects para mantener el mantenimiento y reutilización de la suite.
 
 ## 3. Alcance
 
@@ -142,19 +142,3 @@ Sin `data-testid` → los locators usan roles, placeholders y texto (ver *Recome
 ## 8. Criterios de entrada/salida
 - **Entrada:** sitio disponible (healthcheck `GET /api/teams` = 200).
 - **Salida:** 100% de `@smoke` en verde; 0 violaciones a11y críticas nuevas; 0 diffs visuales no aprobados; bugs conocidos rastreados con `test.fail`.
-
-## 9. Riesgos
-| Riesgo | Mitigación |
-|---|---|
-| Datos vivos cambian (votos, feed) | Asserts comparan UI vs API en la misma ejecución; visual 100% mock |
-| Imágenes externas (Wikimedia, picsum, flagcdn) lentas/inestables | En visual se sirven placeholders locales vía `page.route` |
-| Animaciones (marquee, hover scale, spinners) | `animations: 'disabled'` + máscara del feed |
-| Selectores frágiles sin `data-testid` | Locators centralizados en Page/Component Objects; recomendar test ids |
-| Pruebas de escritura contaminan prod | `@write` opt-in + prefijo + mocks por defecto |
-
-## 10. Recomendaciones al equipo de desarrollo
-1. Agregar `data-testid` (`team-card`, `search-input`, `league-filter`, `country-filter`, `pagination-*`, `comment-form`, `comment-item`).
-2. Rutas reales (`/team/:id`) para deep linking y pruebas más rápidas.
-3. Validación server-side (zod/express-validator) y respuestas 400 con mensajes de negocio.
-4. Endpoint `DELETE` o entorno de staging para limpiar datos de prueba.
-5. Corregir los hallazgos de accesibilidad (usar `<button>`/`<a>` en las tarjetas, `aria-label` en los iconos, `htmlFor` en los labels).

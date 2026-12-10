@@ -1,7 +1,7 @@
 {
   "name": "futbol-e2e",
   "version": "1.0.0",
-  "description": "Suite de automatización E2E, API, accesibilidad y visual para Elite Football Explorer (futbol1.geekqa.net)",
+  "description": "Suite de automatización con Playwright y TypeScript para Elite Football Explorer: pruebas E2E, API, accesibilidad y visual con GitHub Actions.",
   "scripts": {
     "test": "playwright test",
     "test:smoke": "playwright test --grep @smoke",
@@ -15,7 +15,15 @@
     "report": "playwright show-report",
     "typecheck": "tsc --noEmit"
   },
-  "keywords": [],
+  "keywords": [
+    "playwright",
+    "typescript",
+    "e2e",
+    "api",
+    "accessibility",
+    "visual-testing",
+    "github-actions"
+  ],
   "author": "",
   "license": "ISC",
   "devDependencies": {

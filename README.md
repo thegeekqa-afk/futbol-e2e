@@ -1,8 +1,8 @@
 # ⚽ futbol-e2e — Automatización de pruebas para Elite Football Explorer
 
-Suite de **Playwright + TypeScript** para [futbol1.geekqa.net](https://futbol1.geekqa.net/) con 4 capas: **funcional E2E, API, accesibilidad y regresión visual**. Usa Page Object Model con componentes, fixtures tipadas, contratos con Zod y mocks deterministas.
+Suite de automatización con **Playwright + TypeScript** para [Elite Football Explorer](https://futbol1.geekqa.net/). Cubre pruebas funcionales E2E, API, accesibilidad y regresión visual mediante Page Objects, Component Objects, fixtures tipadas, contratos Zod y datos mock deterministas.
 
-📋 Plan completo, matriz de casos y hallazgos: [`TEST_PLAN.md`](./TEST_PLAN.md)
+📋 Estrategia y matriz de casos: [`TEST_PLAN.md`](./TEST_PLAN.md)
 
 ## 🚀 Inicio rápido
 
@@ -28,35 +28,26 @@ npm run report              # abre el reporte HTML
 ```
 futbol-e2e/
 ├── playwright.config.ts        # proyectos: api · chromium · mobile · visual (+ firefox/webkit)
-├── TEST_PLAN.md                # estrategia, matriz de casos, riesgos, hallazgos
+├── TEST_PLAN.md                # estrategia y matriz de casos
 ├── src/
 │   ├── config/env.ts           # configuración centralizada (.env) + reglas de negocio
-│   ├── api/                    # clientes de API (Template Method sobre APIRequestContext)
-│   │   ├── BaseApi.ts          #   envío, tiempos, parseo y validación de contrato
+│   ├── api/                    # clientes API
+│   │   ├── BaseApi.ts
 │   │   ├── TeamsApi.ts
 │   │   └── CommentsApi.ts
-│   ├── schemas/                # contratos Zod (Team, Comment, RecentComment…)
+│   ├── schemas/                # contratos Zod
 │   ├── pages/                  # Page Objects
-│   │   ├── BasePage.ts
-│   │   ├── HomePage.ts
-│   │   └── TeamDetailPage.ts
-│   ├── components/             # Page Component Objects reutilizables
-│   │   ├── TeamCard.ts  FilterBar.ts  Pagination.ts
-│   │   ├── ActivityFeed.ts  VotesChart.ts
-│   │   └── CommentForm.ts  CommentList.ts
-│   ├── fixtures/index.ts       # test extendido: pages, APIs, mocks, apiTeams, guardia @write
-│   ├── mocks/ApiMocker.ts      # Facade sobre page.route (API + imágenes externas)
-│   ├── builders/CommentBuilder.ts  # Builder de datos de prueba
-│   └── utils/
-│       ├── oracle.ts           # oráculo: resultado esperado según reglas de negocio
-│       ├── a11y.ts             # wrapper axe-core + baseline de violaciones conocidas
-│       └── knownBug.ts         # bugs conocidos como test.fail anotado
+│   ├── components/             # Component Objects
+│   ├── fixtures/index.ts       # fixtures y datos compartidos
+│   ├── mocks/ApiMocker.ts      # mocks de API e imágenes
+│   ├── builders/CommentBuilder.ts
+│   └── utils/                  # oráculos, accesibilidad y bugs conocidos
 ├── tests/
-│   ├── api/                    # contrato, reglas, negativos, seguridad, SLA
-│   ├── e2e/                    # home, búsqueda/filtros, paginación, detalle, muro, resiliencia
-│   ├── a11y/                   # axe WCAG 2.1 AA + teclado + semántica
-│   └── visual/                 # toHaveScreenshot con datos mock
-├── test-data/mocks/            # teams.json, comments.json, placeholder.svg
+│   ├── api/
+│   ├── e2e/
+│   ├── a11y/
+│   └── visual/
+├── test-data/mocks/
 └── .github/workflows/playwright.yml
 ```
 
@@ -64,13 +55,13 @@ futbol-e2e/
 
 | Patrón | Dónde | Para qué |
 |---|---|---|
-| **Page Object + Page Component Object** | `pages/`, `components/` | Los locators viven en un solo lugar; los tests hablan el lenguaje del negocio |
-| **Fixtures (Dependency Injection)** | `fixtures/index.ts` | Cada test recibe `homePage`, `teamsApi`, `mock`, `apiTeams`… ya construidos |
-| **Template Method** | `api/BaseApi.ts` | Envío, medición y validación comunes; los clientes concretos solo declaran endpoints |
-| **Builder** | `builders/CommentBuilder.ts` | Datos válidos por defecto, variaciones explícitas para casos negativos |
-| **Facade** | `mocks/ApiMocker.ts` | API simple sobre `page.route` para mockear respuestas, errores y capturar payloads |
-| **Test Oracle** | `utils/oracle.ts` | El resultado esperado se calcula desde la API y no se hardcodea (los datos de prod cambian) |
-| **Data-driven** | negativos de API, ligas, ratings | Un caso por dato sin duplicar código |
+| **Page Object + Component Object** | `pages/`, `components/` | Centraliza locators y acciones reutilizables |
+| **Fixtures** | `fixtures/index.ts` | Inyecta páginas, APIs y mocks en cada prueba |
+| **Template Method** | `api/BaseApi.ts` | Centraliza envío, medición y validación |
+| **Builder** | `builders/CommentBuilder.ts` | Construye datos válidos y casos negativos |
+| **Facade** | `mocks/ApiMocker.ts` | Simplifica rutas mockeadas y respuestas deterministas |
+| **Test Oracle** | `utils/oracle.ts` | Deriva resultados esperados desde datos de la API |
+| **Data-driven** | negativos de API, ligas y ratings | Ejecuta casos parametrizados sin duplicar código |
 
 ## 🏷️ Tags
 
@@ -83,27 +74,24 @@ npx playwright test --grep-invert @write
 
 ## 🐞 Bugs conocidos
 
-Se codifican con `knownBug(id, descripción)`, que llama a `test.fail()` y agrega una anotación `issue`. Mientras el bug exista, el test cuenta como **esperado**. Cuando se corrige, Playwright reporta *"expected to fail but passed"* para que quites la marca. Ver la lista completa en `TEST_PLAN.md §6`.
+Los casos conocidos se marcan con `knownBug(id, descripción)`, mediante `test.fail()` y una anotación `issue`. Mientras el comportamiento persista, la prueba queda como resultado esperado.
 
 ## 🖼️ Regresión visual
 
-- API, feed e imágenes externas **mockeadas** (`ApiMocker.all()` + `stubExternalImages()`), con animaciones congeladas. Así los snapshots no cambian cuando la comunidad vota.
-- Los baselines dependen del SO (`-linux`, `-darwin`, `-win32`). Generalos en el mismo entorno donde los comparas; lo recomendado es CI con `workflow_dispatch → visual-update`.
+- API, feed e imágenes externas se mockean con datos deterministas.
+- Las animaciones se deshabilitan durante las comparaciones.
+- Los baselines dependen del sistema operativo y pueden actualizarse desde GitHub Actions.
 
 ## ♿ Accesibilidad
 
-`scanA11y()` corre axe con WCAG 2.1 A/AA, adjunta el JSON al reporte y **solo falla ante violaciones nuevas** críticas o serias. Las ya conocidas están en `KNOWN_A11Y_ISSUES` (en `src/utils/a11y.ts`): cuando corrijas una, sácala de ahí.
+Las pruebas usan axe-core con WCAG 2.1 A/AA. Se generan resultados durante la ejecución y solo se consideran violaciones nuevas fuera del baseline conocido.
 
 ## ⚙️ Variables de entorno
 
 | Variable | Default | Descripción |
 |---|---|---|
 | `BASE_URL` | `https://futbol1.geekqa.net` | URL bajo prueba |
-| `ALLOW_WRITE` | `false` | Habilita los tests `@write` |
+| `ALLOW_WRITE` | `false` | Habilita las pruebas `@write` |
 | `API_SLA_MS` | `2000` | Umbral de tiempo de respuesta |
-| `CROSS_BROWSER` | `false` | Agrega los proyectos `firefox` y `webkit` |
+| `CROSS_BROWSER` | `false` | Agrega Firefox y WebKit |
 | `RUN_ID` | timestamp | Sufijo de los datos creados |
-
-## 💡 Recomendaciones para la app
-
-Agregar `data-testid` y rutas reales (`/team/:id`) haría los locators más robustos y las pruebas más rápidas. Ver `TEST_PLAN.md §10`.
