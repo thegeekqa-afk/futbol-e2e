@@ -29,7 +29,7 @@ export default defineConfig({
   ],
   use: {
     baseURL: env.baseUrl,
-    headless: process.env.CI !== 'true' && process.env.GITHUB_ACTIONS !== 'true',
+    headless: process.env.PLAYWRIGHT_HEADLESS === 'true' || env.isCI || process.env.GITHUB_ACTIONS === 'true',
     locale: 'es-CO',
     timezoneId: 'America/Bogota',
     trace: 'retain-on-failure',
