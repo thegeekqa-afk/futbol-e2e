@@ -1,17 +1,21 @@
-name: Playwright
+name: CI Playwright
 
 on:
   push:
     branches: [main]
   pull_request:
+    branches: [main]
   schedule:
-    - cron: '0 11 * * *' # 06:00 Bogotá: regresión completa nightly
+    - cron: '0 11 * * *' # 06:00 Bogotá
   workflow_dispatch:
     inputs:
       suite:
-        description: 'Suite a ejecutar'
+        description: Suite a ejecutar
         type: choice
-        options: [smoke, full, visual-update]
+        options:
+          - smoke
+          - full
+          - visual-update
         default: smoke
 
 env:
@@ -22,28 +26,101 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: read
+
 jobs:
-  test:
+  quality:
+    name: 1 - Validación de código
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
-      - run: npx playwright install --with-deps chromium
-      - run: npm run typecheck
 
-      - name: Smoke (push / PR)
-        if: github.event_name != 'schedule' && (github.event_name != 'workflow_dispatch' || inputs.suite == 'smoke')
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Ejecutar typecheck
+        run: npm run typecheck
+
+  smoke:
+    name: 2 - Pruebas Smoke
+    needs: quality
+    if: github.event_name == 'push' || github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.suite == 'smoke')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Instalar Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Ejecutar smoke tests
         run: npm run test:smoke
 
-      - name: Regresión completa (nightly / manual)
-        if: github.event_name == 'schedule' || inputs.suite == 'full'
+  full:
+    name: 3 - Regresión completa
+    needs: quality
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.suite == 'full')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Instalar Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Ejecutar regresión completa
         run: npx playwright test
 
-      - name: Actualizar baselines visuales (manual)
-        if: inputs.suite == 'visual-update'
+  visual-update:
+    name: 3 - Actualizar baselines visuales
+    needs: quality
+    if: github.event_name == 'workflow_dispatch' && inputs.suite == 'visual-update'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Instalar Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Actualizar snapshots visuales
         run: npm run test:visual:update

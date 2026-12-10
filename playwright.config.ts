@@ -29,7 +29,7 @@ export default defineConfig({
   ],
   use: {
     baseURL: env.baseUrl,
-    headless: false,
+    headless: !env.isCI,
     locale: 'es-CO',
     timezoneId: 'America/Bogota',
     trace: 'retain-on-failure',
