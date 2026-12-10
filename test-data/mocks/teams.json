@@ -1,0 +1,932 @@
+[
+  {
+    "id": 1,
+    "name": "Real Madrid CF",
+    "country": "Spain",
+    "countryCode": "ES",
+    "cups": 15,
+    "participations": 54,
+    "founded": 1902,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg",
+    "stadium": {
+      "name": "Santiago Bernabéu",
+      "capacity": 81044,
+      "city": "Madrid",
+      "imageUrl": "https://picsum.photos/seed/madrid/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Mbappé",
+        "position": "FW",
+        "nationality": "France"
+      }
+    ],
+    "description": "El club más laureado de la historia.",
+    "voteCount": 42,
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary": "#FEBE10"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 2,
+    "name": "AC Milan",
+    "country": "Italy",
+    "countryCode": "IT",
+    "cups": 7,
+    "participations": 31,
+    "founded": 1899,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Logo_of_AC_Milan.svg",
+    "stadium": {
+      "name": "San Siro",
+      "capacity": 80018,
+      "city": "Milan",
+      "imageUrl": "https://picsum.photos/seed/milan/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Leão",
+        "position": "FW",
+        "nationality": "Portugal"
+      }
+    ],
+    "description": "Orgullo de Italia en Europa.",
+    "voteCount": 35,
+    "colors": {
+      "primary": "#FB090B",
+      "secondary": "#000000"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 101,
+    "name": "CA Independiente",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "cups": 7,
+    "participations": 20,
+    "founded": 1905,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Escudo_del_Club_Atl%C3%A9tico_Independiente.svg",
+    "stadium": {
+      "name": "Libertadores de América",
+      "capacity": 49592,
+      "city": "Avellaneda",
+      "imageUrl": "https://picsum.photos/seed/rojo/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Rey",
+        "position": "GK",
+        "nationality": "Argentina"
+      }
+    ],
+    "description": "El Rey de Copas de América.",
+    "voteCount": 43,
+    "colors": {
+      "primary": "#E30613",
+      "secondary": "#FFFFFF"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 4,
+    "name": "Bayern Munich",
+    "country": "Germany",
+    "countryCode": "DE",
+    "cups": 6,
+    "participations": 40,
+    "founded": 1900,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1b/FC_Bayern_M%C3%BCnchen_logo_%282017%29.svg",
+    "stadium": {
+      "name": "Allianz Arena",
+      "capacity": 75000,
+      "city": "Munich",
+      "imageUrl": "https://picsum.photos/seed/bayern/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Kane",
+        "position": "FW",
+        "nationality": "England"
+      }
+    ],
+    "description": "El gigante de Baviera.",
+    "voteCount": 28,
+    "colors": {
+      "primary": "#DC052D",
+      "secondary": "#0066B2"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 102,
+    "name": "Boca Juniors",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "cups": 6,
+    "participations": 32,
+    "founded": 1905,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Logo_del_Club_Atl%C3%A9tico_Boca_Juniors.svg",
+    "stadium": {
+      "name": "La Bombonera",
+      "capacity": 54000,
+      "city": "Buenos Aires",
+      "imageUrl": "https://picsum.photos/seed/boca/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Cavani",
+        "position": "FW",
+        "nationality": "Uruguay"
+      }
+    ],
+    "description": "La mística xeneize.",
+    "voteCount": 36,
+    "colors": {
+      "primary": "#0033A0",
+      "secondary": "#FFCD00"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 3,
+    "name": "Liverpool FC",
+    "country": "England",
+    "countryCode": "GB",
+    "cups": 6,
+    "participations": 25,
+    "founded": 1892,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/0/0c/Liverpool_FC.svg",
+    "stadium": {
+      "name": "Anfield",
+      "capacity": 61276,
+      "city": "Liverpool",
+      "imageUrl": "https://picsum.photos/seed/lfc/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Salah",
+        "position": "FW",
+        "nationality": "Egypt"
+      }
+    ],
+    "description": "You will never walk alone.",
+    "voteCount": 30,
+    "colors": {
+      "primary": "#C8102E",
+      "secondary": "#F6EB61"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 103,
+    "name": "Peñarol",
+    "country": "Uruguay",
+    "countryCode": "UY",
+    "cups": 5,
+    "participations": 49,
+    "founded": 1891,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Logo_Club_Atl%C3%A9tico_Pe%C3%B1arol.svg",
+    "stadium": {
+      "name": "Campeón del Siglo",
+      "capacity": 40000,
+      "city": "Montevideo",
+      "imageUrl": "https://picsum.photos/seed/manya/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Leo Fernández",
+        "position": "MF",
+        "nationality": "Uruguay"
+      }
+    ],
+    "description": "Campeón del Siglo.",
+    "voteCount": 31,
+    "colors": {
+      "primary": "#000000",
+      "secondary": "#FFD700"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 5,
+    "name": "FC Barcelona",
+    "country": "Spain",
+    "countryCode": "ES",
+    "cups": 5,
+    "participations": 34,
+    "founded": 1899,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona.svg",
+    "stadium": {
+      "name": "Camp Nou",
+      "capacity": 99354,
+      "city": "Barcelona",
+      "imageUrl": "https://picsum.photos/seed/barca/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Lamine Yamal",
+        "position": "FW",
+        "nationality": "Spain"
+      }
+    ],
+    "description": "Més que un club.",
+    "voteCount": 21,
+    "colors": {
+      "primary": "#A50044",
+      "secondary": "#004D98"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 104,
+    "name": "River Plate",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "cups": 4,
+    "participations": 40,
+    "founded": 1901,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Escudo_del_C_A_River_Plate.svg",
+    "stadium": {
+      "name": "Mâs Monumental",
+      "capacity": 84567,
+      "city": "Buenos Aires",
+      "imageUrl": "https://picsum.photos/seed/river/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Armani",
+        "position": "GK",
+        "nationality": "Argentina"
+      }
+    ],
+    "description": "El Millonario de Núñez.",
+    "voteCount": 29,
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary": "#E30613"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 6,
+    "name": "Ajax Amsterdam",
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "cups": 4,
+    "participations": 38,
+    "founded": 1900,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/7/79/Ajax_Amsterdam.svg",
+    "stadium": {
+      "name": "Johan Cruyff Arena",
+      "capacity": 55865,
+      "city": "Amsterdam",
+      "imageUrl": "https://picsum.photos/seed/ajax/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Henderson",
+        "position": "MF",
+        "nationality": "England"
+      }
+    ],
+    "description": "Cuna del fútbol total.",
+    "voteCount": 18,
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary": "#D2122E"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 105,
+    "name": "Estudiantes LP",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "cups": 4,
+    "participations": 17,
+    "founded": 1905,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Estudiantes_de_La_Plata_logo.svg",
+    "stadium": {
+      "name": "Jorge Luis Hirschi",
+      "capacity": 32530,
+      "city": "La Plata",
+      "imageUrl": "https://picsum.photos/seed/pincha/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Ascacibar",
+        "position": "MF",
+        "nationality": "Argentina"
+      }
+    ],
+    "description": "Mística y escuela.",
+    "voteCount": 22,
+    "colors": {
+      "primary": "#E30613",
+      "secondary": "#FFFFFF"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 107,
+    "name": "Nacional",
+    "country": "Uruguay",
+    "countryCode": "UY",
+    "cups": 3,
+    "participations": 51,
+    "founded": 1899,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Logo_Club_Nacional_de_Football.svg",
+    "stadium": {
+      "name": "Gran Parque Central",
+      "capacity": 34000,
+      "city": "Montevideo",
+      "imageUrl": "https://picsum.photos/seed/bolso/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Nicolás López",
+        "position": "FW",
+        "nationality": "Uruguay"
+      }
+    ],
+    "description": "El Bolso uruguayo.",
+    "voteCount": 16,
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary": "#1E3163"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 106,
+    "name": "Olimpia",
+    "country": "Paraguay",
+    "countryCode": "PY",
+    "cups": 3,
+    "participations": 45,
+    "founded": 1902,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Escudo_del_Club_Olimpia.svg",
+    "stadium": {
+      "name": "Manuel Ferreira",
+      "capacity": 22000,
+      "city": "Asunción",
+      "imageUrl": "https://picsum.photos/seed/olimpia/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Lucas Pratto",
+        "position": "FW",
+        "nationality": "Argentina"
+      }
+    ],
+    "description": "El Decano de Paraguay.",
+    "voteCount": 19,
+    "colors": {
+      "primary": "#FFFFFF",
+      "secondary": "#000000"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 8,
+    "name": "Manchester United",
+    "country": "England",
+    "countryCode": "GB",
+    "cups": 3,
+    "participations": 30,
+    "founded": 1878,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+    "stadium": {
+      "name": "Old Trafford",
+      "capacity": 74310,
+      "city": "Manchester",
+      "imageUrl": "https://picsum.photos/seed/mufc/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Bruno Fernandes",
+        "position": "MF",
+        "nationality": "Portugal"
+      }
+    ],
+    "description": "The Red Devils.",
+    "voteCount": 12,
+    "colors": {
+      "primary": "#DA291C",
+      "secondary": "#FBE122"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 7,
+    "name": "Inter Milan",
+    "country": "Italy",
+    "countryCode": "IT",
+    "cups": 3,
+    "participations": 25,
+    "founded": 1908,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/0/05/FC_Internazionale_Milano_2021.svg",
+    "stadium": {
+      "name": "Giuseppe Meazza",
+      "capacity": 80018,
+      "city": "Milan",
+      "imageUrl": "https://picsum.photos/seed/inter/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Lautaro Martínez",
+        "position": "FW",
+        "nationality": "Argentina"
+      }
+    ],
+    "description": "Nerazzurri por el mundo.",
+    "voteCount": 15,
+    "colors": {
+      "primary": "#010E80",
+      "secondary": "#000000"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 111,
+    "name": "Palmeiras",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "cups": 3,
+    "participations": 24,
+    "founded": 1914,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/1/10/Palmeiras_logo.svg",
+    "stadium": {
+      "name": "Allianz Parque",
+      "capacity": 43713,
+      "city": "São Paulo",
+      "imageUrl": "https://picsum.photos/seed/verdao/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Raphael Veiga",
+        "position": "MF",
+        "nationality": "Brazil"
+      }
+    ],
+    "description": "O Alviverde Imponente.",
+    "voteCount": 6,
+    "colors": {
+      "primary": "#006437",
+      "secondary": "#FFFFFF"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 108,
+    "name": "São Paulo FC",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "cups": 3,
+    "participations": 22,
+    "founded": 1930,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/f/f6/Sao_Paulo_FC.svg",
+    "stadium": {
+      "name": "Morumbi",
+      "capacity": 66795,
+      "city": "São Paulo",
+      "imageUrl": "https://picsum.photos/seed/spfc/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Lucas Moura",
+        "position": "FW",
+        "nationality": "Brazil"
+      }
+    ],
+    "description": "O Clube da Fé.",
+    "voteCount": 13,
+    "colors": {
+      "primary": "#FE0000",
+      "secondary": "#000000"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 110,
+    "name": "Grêmio",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "cups": 3,
+    "participations": 22,
+    "founded": 1903,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/f/f1/Gremio_logo.svg",
+    "stadium": {
+      "name": "Arena do Grêmio",
+      "capacity": 55662,
+      "city": "Porto Alegre",
+      "imageUrl": "https://picsum.photos/seed/gremio/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Soteldo",
+        "position": "FW",
+        "nationality": "Venezuela"
+      }
+    ],
+    "description": "Rei de Copas do Brasil.",
+    "voteCount": 8,
+    "colors": {
+      "primary": "#00ADEF",
+      "secondary": "#000000"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 112,
+    "name": "Flamengo",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "cups": 3,
+    "participations": 20,
+    "founded": 1895,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Flamengo_brazil.svg",
+    "stadium": {
+      "name": "Maracanã",
+      "capacity": 78838,
+      "city": "Rio de Janeiro",
+      "imageUrl": "https://picsum.photos/seed/fla/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Gabigol",
+        "position": "FW",
+        "nationality": "Brazil"
+      }
+    ],
+    "description": "O mais querido do Brasil.",
+    "voteCount": 4,
+    "colors": {
+      "primary": "#C8102E",
+      "secondary": "#000000"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 109,
+    "name": "Santos FC",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "cups": 3,
+    "participations": 16,
+    "founded": 1912,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/35/Santos_logo.svg",
+    "stadium": {
+      "name": "Vila Belmiro",
+      "capacity": 16068,
+      "city": "Santos",
+      "imageUrl": "https://picsum.photos/seed/santos/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Gil",
+        "position": "DF",
+        "nationality": "Brazil"
+      }
+    ],
+    "description": "El club de Pelé.",
+    "voteCount": 10,
+    "colors": {
+      "primary": "#000000",
+      "secondary": "#FFFFFF"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 12,
+    "name": "Benfica",
+    "country": "Portugal",
+    "countryCode": "PT",
+    "cups": 2,
+    "participations": 43,
+    "founded": 1904,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/a/a2/SL_Benfica_logo.svg",
+    "stadium": {
+      "name": "Estádio da Luz",
+      "capacity": 64642,
+      "city": "Lisbon",
+      "imageUrl": "https://picsum.photos/seed/benfica/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Di María",
+        "position": "FW",
+        "nationality": "Argentina"
+      }
+    ],
+    "description": "As Águias.",
+    "voteCount": 3,
+    "colors": {
+      "primary": "#E83030",
+      "secondary": "#FFFFFF"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 9,
+    "name": "Juventus FC",
+    "country": "Italy",
+    "countryCode": "IT",
+    "cups": 2,
+    "participations": 37,
+    "founded": 1897,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Juventus_FC_2017_icon_%28black%29.svg",
+    "stadium": {
+      "name": "Allianz Stadium",
+      "capacity": 41507,
+      "city": "Turin",
+      "imageUrl": "https://picsum.photos/seed/juve/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Vlahovic",
+        "position": "FW",
+        "nationality": "Serbia"
+      }
+    ],
+    "description": "La Vecchia Signora.",
+    "voteCount": 9,
+    "colors": {
+      "primary": "#000000",
+      "secondary": "#FFFFFF"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 11,
+    "name": "FC Porto",
+    "country": "Portugal",
+    "countryCode": "PT",
+    "cups": 2,
+    "participations": 37,
+    "founded": 1893,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/f/f1/FC_Porto.svg",
+    "stadium": {
+      "name": "Estádio do Dragão",
+      "capacity": 50033,
+      "city": "Porto",
+      "imageUrl": "https://picsum.photos/seed/porto/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Nico González",
+        "position": "MF",
+        "nationality": "Spain"
+      }
+    ],
+    "description": "Los Dragones de Portugal.",
+    "voteCount": 5,
+    "colors": {
+      "primary": "#005CA9",
+      "secondary": "#FFFFFF"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 114,
+    "name": "Atlético Nacional",
+    "country": "Colombia",
+    "countryCode": "CO",
+    "cups": 2,
+    "participations": 25,
+    "founded": 1947,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Escudo_de_Atl%C3%A9tico_Nacional.svg",
+    "stadium": {
+      "name": "Atanasio Girardot",
+      "capacity": 44739,
+      "city": "Medellín",
+      "imageUrl": "https://picsum.photos/seed/atlnac/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Cardona",
+        "position": "MF",
+        "nationality": "Colombia"
+      }
+    ],
+    "description": "El Rey de Copas de Colombia.",
+    "voteCount": 2,
+    "colors": {
+      "primary": "#009966",
+      "secondary": "#FFFFFF"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 10,
+    "name": "Chelsea FC",
+    "country": "England",
+    "countryCode": "GB",
+    "cups": 2,
+    "participations": 19,
+    "founded": 1905,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
+    "stadium": {
+      "name": "Stamford Bridge",
+      "capacity": 40341,
+      "city": "London",
+      "imageUrl": "https://picsum.photos/seed/cfc/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Palmer",
+        "position": "MF",
+        "nationality": "England"
+      }
+    ],
+    "description": "The Blues.",
+    "voteCount": 7,
+    "colors": {
+      "primary": "#034694",
+      "secondary": "#FFFFFF"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 115,
+    "name": "Cruzeiro",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "cups": 2,
+    "participations": 17,
+    "founded": 1921,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Cruzeiro_Esporte_Clube_%28logo%29.svg",
+    "stadium": {
+      "name": "Mineirão",
+      "capacity": 61846,
+      "city": "Belo Horizonte",
+      "imageUrl": "https://picsum.photos/seed/cru/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Matheus Pereira",
+        "position": "MF",
+        "nationality": "Brazil"
+      }
+    ],
+    "description": "La Bestia Negra.",
+    "voteCount": 1,
+    "colors": {
+      "primary": "#005BA9",
+      "secondary": "#FFFFFF"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 113,
+    "name": "Internacional",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "cups": 2,
+    "participations": 16,
+    "founded": 1909,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/f/f1/Internacional_logo.svg",
+    "stadium": {
+      "name": "Beira-Rio",
+      "capacity": 50842,
+      "city": "Porto Alegre",
+      "imageUrl": "https://picsum.photos/seed/interbr/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Enner Valencia",
+        "position": "FW",
+        "nationality": "Ecuador"
+      }
+    ],
+    "description": "O Colorado Gaúcho.",
+    "voteCount": 3,
+    "colors": {
+      "primary": "#E30613",
+      "secondary": "#FFFFFF"
+    },
+    "league": "libertadores",
+    "otherTrophies": []
+  },
+  {
+    "id": 15,
+    "name": "Nottingham Forest",
+    "country": "England",
+    "countryCode": "GB",
+    "cups": 2,
+    "participations": 3,
+    "founded": 1865,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/e/e5/Nottingham_Forest_F.C._logo.svg",
+    "stadium": {
+      "name": "City Ground",
+      "capacity": 30445,
+      "city": "Nottingham",
+      "imageUrl": "https://picsum.photos/seed/nffc/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Hudson-Odoi",
+        "position": "FW",
+        "nationality": "England"
+      }
+    ],
+    "description": "Milagro histórico inglés.",
+    "voteCount": 0,
+    "colors": {
+      "primary": "#DD0000",
+      "secondary": "#FFFFFF"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 14,
+    "name": "Borussia Dortmund",
+    "country": "Germany",
+    "countryCode": "DE",
+    "cups": 1,
+    "participations": 22,
+    "founded": 1909,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/6/67/Borussia_Dortmund_logo.svg",
+    "stadium": {
+      "name": "Signal Iduna Park",
+      "capacity": 81365,
+      "city": "Dortmund",
+      "imageUrl": "https://picsum.photos/seed/bvb/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Brandt",
+        "position": "MF",
+        "nationality": "Germany"
+      }
+    ],
+    "description": "Echte Liebe.",
+    "voteCount": 1,
+    "colors": {
+      "primary": "#FDE100",
+      "secondary": "#000000"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  },
+  {
+    "id": 13,
+    "name": "Manchester City",
+    "country": "England",
+    "countryCode": "GB",
+    "cups": 1,
+    "participations": 13,
+    "founded": 1880,
+    "logo": "https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg",
+    "stadium": {
+      "name": "Etihad Stadium",
+      "capacity": 53400,
+      "city": "Manchester",
+      "imageUrl": "https://picsum.photos/seed/mcfc/800/400"
+    },
+    "keyPlayers": [
+      {
+        "name": "Haaland",
+        "position": "FW",
+        "nationality": "Norway"
+      }
+    ],
+    "description": "El poder azul del City.",
+    "voteCount": 2,
+    "colors": {
+      "primary": "#6CABDD",
+      "secondary": "#1C2C5B"
+    },
+    "league": "champions",
+    "otherTrophies": []
+  }
+]

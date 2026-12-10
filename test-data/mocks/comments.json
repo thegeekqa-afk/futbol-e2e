@@ -1,0 +1,56 @@
+[
+  {
+    "id": 900,
+    "team_id": 1,
+    "fan_name": "Laura Gómez",
+    "fan_country": "Colombia",
+    "rating": 5,
+    "comment_text": "¡Vamos campeón! Mensaje de prueba 1",
+    "created_at": "2026-11-20T15:00:00.000Z"
+  },
+  {
+    "id": 901,
+    "team_id": 2,
+    "fan_name": "Carlos Ruiz",
+    "fan_country": "Argentina",
+    "rating": 4,
+    "comment_text": "¡Vamos campeón! Mensaje de prueba 2",
+    "created_at": "2026-11-19T15:00:00.000Z"
+  },
+  {
+    "id": 902,
+    "team_id": 101,
+    "fan_name": "Ana Torres",
+    "fan_country": "México",
+    "rating": 3,
+    "comment_text": "¡Vamos campeón! Mensaje de prueba 3",
+    "created_at": "2026-11-18T15:00:00.000Z"
+  },
+  {
+    "id": 903,
+    "team_id": 1,
+    "fan_name": "Diego Pérez",
+    "fan_country": "España",
+    "rating": 2,
+    "comment_text": "¡Vamos campeón! Mensaje de prueba 4",
+    "created_at": "2026-11-17T15:00:00.000Z"
+  },
+  {
+    "id": 904,
+    "team_id": 2,
+    "fan_name": "Sofía Díaz",
+    "fan_country": "Chile",
+    "rating": 1,
+    "comment_text": "¡Vamos campeón! Mensaje de prueba 5",
+    "created_at": "2026-11-16T15:00:00.000Z"
+  },
+  {
+    "id": 905,
+    "team_id": 101,
+    "fan_name": "Mateo López",
+    "fan_country": "Perú",
+    "rating": 5,
+    "comment_text": "¡Vamos campeón! Mensaje de prueba 6",
+    "created_at": "2026-11-15T15:00:00.000Z"
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "name": "futbol-e2e",
+  "version": "1.0.0",
+  "description": "Suite de automatización E2E, API, accesibilidad y visual para Elite Football Explorer (futbol1.geekqa.net)",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:api": "playwright test --project=api",
+    "test:e2e": "playwright test --project=chromium --project=mobile tests/e2e",
+    "test:a11y": "playwright test --project=chromium tests/a11y",
+    "test:visual": "playwright test --project=visual",
+    "test:visual:update": "playwright test --project=visual --update-snapshots",
+    "test:write": "cross-env ALLOW_WRITE=true playwright test --grep @write",
+    "test:cross": "cross-env CROSS_BROWSER=true playwright test tests/e2e",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.6.12",
+    "cross-env": "^10.1.0",
+    "dotenv": "^18.0.10",
+    "typescript": "~5.8",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  }
+}

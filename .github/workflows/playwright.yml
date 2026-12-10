@@ -1,0 +1,49 @@
+name: Playwright
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 11 * * *' # 06:00 Bogotá: regresión completa nightly
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: 'Suite a ejecutar'
+        type: choice
+        options: [smoke, full, visual-update]
+        default: smoke
+
+env:
+  BASE_URL: ${{ vars.BASE_URL || 'https://futbol1.geekqa.net' }}
+  CI: true
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run typecheck
+
+      - name: Smoke (push / PR)
+        if: github.event_name != 'schedule' && (github.event_name != 'workflow_dispatch' || inputs.suite == 'smoke')
+        run: npm run test:smoke
+
+      - name: Regresión completa (nightly / manual)
+        if: github.event_name == 'schedule' || inputs.suite == 'full'
+        run: npx playwright test
+
+      - name: Actualizar baselines visuales (manual)
+        if: inputs.suite == 'visual-update'
+        run: npm run test:visual:update
