@@ -32,7 +32,7 @@ permissions:
 jobs:
   quality:
     name: 1 - Validación de código
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - name: Descargar repositorio
@@ -54,7 +54,7 @@ jobs:
     name: 2 - Pruebas Smoke
     needs: quality
     if: github.event_name == 'push' || github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.suite == 'smoke')
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - name: Descargar repositorio
@@ -79,7 +79,7 @@ jobs:
     name: 3 - Regresión completa
     needs: quality
     if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.suite == 'full')
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - name: Descargar repositorio
@@ -104,7 +104,7 @@ jobs:
     name: 3 - Actualizar baselines visuales
     needs: quality
     if: github.event_name == 'workflow_dispatch' && inputs.suite == 'visual-update'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - name: Descargar repositorio
